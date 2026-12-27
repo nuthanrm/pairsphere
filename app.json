@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "PairSphere",
+    "slug": "pairsphere",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "scheme": "pairsphere",
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.pairsphere.app"
+    },
+    "android": {
+      "package": "com.pairsphere.app"
+    }
+  }
+}
